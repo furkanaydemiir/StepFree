@@ -2,8 +2,8 @@
 
 StepFree, Ankara Maltepe’deki örnek çalışma alanında yaya yollarını ve fiziksel engelleri gösteren bir rota planlama prototipidir. Haritadan iki nokta seçerek en kısa rotayı ve engelsiz alternatifi karşılaştırabilirsin.
 
+<img width="1859" height="923" alt="image" src="https://github.com/user-attachments/assets/1e355df2-9870-48a0-bf67-3eaf828d26b9" />
 
-![Uploading image.png…]()
 
 
 
