@@ -2,6 +2,11 @@
 
 StepFree, Ankara Maltepe’deki örnek çalışma alanında yaya yollarını ve fiziksel engelleri gösteren bir rota planlama prototipidir. Haritadan iki nokta seçerek en kısa rotayı ve engelsiz alternatifi karşılaştırabilirsin.
 
+
+![Uploading image.png…]()
+
+
+
 ## Çalıştırma
 
 Node.js 20.19+ (20.x) veya 22.12+ gerekir. Proje dizininde şu komutları çalıştır.
