@@ -1,0 +1,816 @@
+{
+  "type": "FeatureCollection",
+  "name": "dummy_walkways",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "road_name": "Demirtepe Metro - Gazi Mustafa Kemal Blv. Girişi",
+        "length_m": 65.0,
+        "min_width_cm": 210,
+        "max_slope_pct": 2.5,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8458, 39.9272],
+          [32.8464, 39.9269]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "road_name": "Şehit Gönenç Cad. Kısa Üst Geçit Bağlantısı (Engelli)",
+        "length_m": 80.0,
+        "min_width_cm": 85,
+        "max_slope_pct": 14.0,
+        "has_steps": true,
+        "surface_quality": 2,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8464, 39.9269],
+          [32.8471, 39.9265]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "road_name": "Şehit Gönenç Cad. Kampüs Önü (Kısa Hat Sonu)",
+        "length_m": 55.0,
+        "min_width_cm": 160,
+        "max_slope_pct": 3.0,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8471, 39.9265],
+          [32.8476, 39.9261]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "road_name": "Maltepe Pazarı Yanı Güney Kaldırımı (Engelsiz Alternatif 1)",
+        "length_m": 95.0,
+        "min_width_cm": 220,
+        "max_slope_pct": 2.0,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8464, 39.9269],
+          [32.8461, 39.9261]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "road_name": "Onur Sokak Yaya Yolu (Engelsiz Alternatif 2)",
+        "length_m": 110.0,
+        "min_width_cm": 190,
+        "max_slope_pct": 3.5,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8461, 39.9261],
+          [32.8470, 39.9257]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "road_name": "Şehit Gönenç Cad. Güney Rampası (Engelsiz Alternatif 3)",
+        "length_m": 75.0,
+        "min_width_cm": 200,
+        "max_slope_pct": 4.0,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8470, 39.9257],
+          [32.8476, 39.9261]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "road_name": "Maltepe Kampüs Ana Giriş - Avlu Bağlantısı",
+        "length_m": 40.0,
+        "min_width_cm": 250,
+        "max_slope_pct": 1.5,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8476, 39.9261],
+          [32.8480, 39.9263]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "road_name": "Kampüs İç Bahçe Merdivenli Kestirme (Riskli/Engelli)",
+        "length_m": 35.0,
+        "min_width_cm": 110,
+        "max_slope_pct": 11.5,
+        "has_steps": true,
+        "surface_quality": 3,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8471, 39.9265],
+          [32.8480, 39.9263]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "road_name": "Örnek Batı · Metro çıkışı bağlantısı",
+        "length_m": 75.9,
+        "min_width_cm": 175,
+        "max_slope_pct": 2.2,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8458, 39.9272],
+          [32.84553, 39.92785]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "road_name": "Örnek Batı · Üst kaldırım",
+        "length_m": 77.4,
+        "min_width_cm": 150,
+        "max_slope_pct": 5.8,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84553, 39.92785],
+          [32.84477, 39.92747]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "road_name": "Örnek Batı · Eğimli geçit",
+        "length_m": 113.3,
+        "min_width_cm": 160,
+        "max_slope_pct": 9.1,
+        "has_steps": false,
+        "surface_quality": 3,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84477, 39.92747],
+          [32.84455, 39.92702],
+          [32.84443, 39.92649]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "road_name": "Örnek Batı · Mahalle bağlantısı",
+        "length_m": 114.7,
+        "min_width_cm": 145,
+        "max_slope_pct": 6.2,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84443, 39.92649],
+          [32.84528, 39.92569]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "road_name": "Örnek Batı · Pazar hattı bağlantısı",
+        "length_m": 83.5,
+        "min_width_cm": 210,
+        "max_slope_pct": 3.3,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84528, 39.92569],
+          [32.8461, 39.9261]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "road_name": "Örnek Batı · Dar ara geçit",
+        "length_m": 165,
+        "min_width_cm": 84,
+        "max_slope_pct": 4.4,
+        "has_steps": false,
+        "surface_quality": 3,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84528, 39.92569],
+          [32.8464, 39.9269]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "road_name": "Örnek Kuzey · Ağaçlık kaldırım",
+        "length_m": 83.6,
+        "min_width_cm": 190,
+        "max_slope_pct": 3.8,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84553, 39.92785],
+          [32.84625, 39.92836]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "road_name": "Örnek Kuzey · Eğimli yol",
+        "length_m": 91.2,
+        "min_width_cm": 155,
+        "max_slope_pct": 9.6,
+        "has_steps": false,
+        "surface_quality": 3,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84625, 39.92836],
+          [32.84729, 39.92855]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "road_name": "Örnek Kuzey · Yaya aksı",
+        "length_m": 86.5,
+        "min_width_cm": 225,
+        "max_slope_pct": 2.7,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84729, 39.92855],
+          [32.84781, 39.92863],
+          [32.84828, 39.92854]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "road_name": "Örnek Kuzey · Köşe bağlantısı",
+        "length_m": 82.5,
+        "min_width_cm": 160,
+        "max_slope_pct": 5.4,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84828, 39.92854],
+          [32.84917, 39.92825]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "road_name": "Örnek Kuzey · Merkez çıkışı",
+        "length_m": 94.1,
+        "min_width_cm": 200,
+        "max_slope_pct": 3.2,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8464, 39.9269],
+          [32.8473, 39.92739]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "road_name": "Örnek Kuzey · Meydan yaklaşımı",
+        "length_m": 129,
+        "min_width_cm": 240,
+        "max_slope_pct": 4.6,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8473, 39.92739],
+          [32.84729, 39.92855]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "road_name": "Örnek Kuzey · Merdivenli kestirme",
+        "length_m": 100.4,
+        "min_width_cm": 130,
+        "max_slope_pct": 12.5,
+        "has_steps": true,
+        "surface_quality": 3,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8473, 39.92739],
+          [32.8471, 39.9265]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "road_name": "Örnek Kuzey · Dik yan kol",
+        "length_m": 152.8,
+        "min_width_cm": 140,
+        "max_slope_pct": 10.2,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8473, 39.92739],
+          [32.84828, 39.92854]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "road_name": "Örnek Doğu · Üst yaya bağlantısı",
+        "length_m": 104.4,
+        "min_width_cm": 195,
+        "max_slope_pct": 4.1,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84917, 39.92825],
+          [32.84878, 39.92736]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "road_name": "Örnek Doğu · Cep meydanı bağlantısı",
+        "length_m": 118.7,
+        "min_width_cm": 220,
+        "max_slope_pct": 2.4,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84878, 39.92736],
+          [32.85015, 39.92755]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 25,
+        "road_name": "Örnek Doğu · Eğimli kaldırım",
+        "length_m": 98.4,
+        "min_width_cm": 135,
+        "max_slope_pct": 11,
+        "has_steps": false,
+        "surface_quality": 3,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.85015, 39.92755],
+          [32.85082, 39.92683]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 26,
+        "road_name": "Örnek Doğu · Alt kaldırım",
+        "length_m": 110.1,
+        "min_width_cm": 170,
+        "max_slope_pct": 5.2,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.85082, 39.92683],
+          [32.84973, 39.9263]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 27,
+        "road_name": "Örnek Doğu · Kampüs bağlantısı",
+        "length_m": 148.3,
+        "min_width_cm": 230,
+        "max_slope_pct": 2.1,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84973, 39.9263],
+          [32.84887, 39.92623],
+          [32.848, 39.9263]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 28,
+        "road_name": "Örnek Doğu · Basamaklı yan geçit",
+        "length_m": 135.3,
+        "min_width_cm": 120,
+        "max_slope_pct": 13.2,
+        "has_steps": true,
+        "surface_quality": 2,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.848, 39.9263],
+          [32.84878, 39.92736]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 29,
+        "road_name": "Örnek Doğu · Güney yönü rampası",
+        "length_m": 105.9,
+        "min_width_cm": 180,
+        "max_slope_pct": 5.9,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84973, 39.9263],
+          [32.8506, 39.92562]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 30,
+        "road_name": "Örnek Güneydoğu · Dönemeç",
+        "length_m": 133.2,
+        "min_width_cm": 165,
+        "max_slope_pct": 4.2,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.8506, 39.92562],
+          [32.8502, 39.92508],
+          [32.84955, 39.92479]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 31,
+        "road_name": "Örnek Güney · Kısa dik bağlantı",
+        "length_m": 113,
+        "min_width_cm": 145,
+        "max_slope_pct": 9.4,
+        "has_steps": false,
+        "surface_quality": 3,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84955, 39.92479],
+          [32.84848, 39.92419]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 32,
+        "road_name": "Örnek Güney · Uzun yaya hattı",
+        "length_m": 134.7,
+        "min_width_cm": 205,
+        "max_slope_pct": 5,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84848, 39.92419],
+          [32.84796, 39.92367],
+          [32.84735, 39.92337]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 33,
+        "road_name": "Örnek Güney · Yeşil alan kenarı",
+        "length_m": 107.2,
+        "min_width_cm": 250,
+        "max_slope_pct": 2,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84735, 39.92337],
+          [32.84612, 39.92357]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 34,
+        "road_name": "Örnek Güneybatı · Dar duvar geçidi",
+        "length_m": 110,
+        "min_width_cm": 78,
+        "max_slope_pct": 5,
+        "has_steps": false,
+        "surface_quality": 2,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84612, 39.92357],
+          [32.84531, 39.92434]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 35,
+        "road_name": "Örnek Güneybatı · Pazar çevresi",
+        "length_m": 150.1,
+        "min_width_cm": 185,
+        "max_slope_pct": 3.6,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84531, 39.92434],
+          [32.84528, 39.92569]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 36,
+        "road_name": "Örnek Güneybatı · Alternatif kaldırım",
+        "length_m": 138.6,
+        "min_width_cm": 215,
+        "max_slope_pct": 4,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84531, 39.92434],
+          [32.84687, 39.92469]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 37,
+        "road_name": "Örnek Güney · Rampa hattı bağlantısı",
+        "length_m": 112.9,
+        "min_width_cm": 200,
+        "max_slope_pct": 6.8,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84687, 39.92469],
+          [32.847, 39.9257]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 38,
+        "road_name": "Örnek Güney · Merdivenli yan kol",
+        "length_m": 152.4,
+        "min_width_cm": 115,
+        "max_slope_pct": 13.5,
+        "has_steps": true,
+        "surface_quality": 3,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84687, 39.92469],
+          [32.84735, 39.92337]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 39,
+        "road_name": "Örnek Güney · Kampüs yönü bağlantısı",
+        "length_m": 225.4,
+        "min_width_cm": 230,
+        "max_slope_pct": 4.8,
+        "has_steps": false,
+        "surface_quality": 5,
+        "has_tactile": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84848, 39.92419],
+          [32.84799, 39.92513],
+          [32.8476, 39.9261]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 40,
+        "road_name": "Örnek Güneydoğu · Avlu yönü bağlantısı",
+        "length_m": 213.7,
+        "min_width_cm": 175,
+        "max_slope_pct": 6.3,
+        "has_steps": false,
+        "surface_quality": 4,
+        "has_tactile": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [32.84955, 39.92479],
+          [32.848, 39.9263]
+        ]
+      }
+    }
+  ]
+}

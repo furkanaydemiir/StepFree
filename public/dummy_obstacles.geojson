@@ -1,0 +1,346 @@
+{
+  "type": "FeatureCollection",
+  "name": "dummy_obstacles",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "obstacle_type": "merdiven",
+        "measurement_val": 18.0,
+        "severity": 3,
+        "description": "4 basamaklı merdiven, alternatif rampa bulunmuyor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8467, 39.9267]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "obstacle_type": "dar_kaldirim",
+        "measurement_val": 85.0,
+        "severity": 3,
+        "description": "Aydınlatma direği nedeniyle kaldırım genişliği 85 cm'ye düşüyor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8469, 39.9266]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "obstacle_type": "dik_rampa",
+        "measurement_val": 11.5,
+        "severity": 2,
+        "description": "TS 12576 sınırının (%8) üzerinde dik bina giriş rampası"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8475, 39.9264]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "obstacle_type": "bozuk_zemin",
+        "measurement_val": 4.5,
+        "severity": 1,
+        "description": "Kilit parke taşlarında çökme ve su birikintisi riski"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8466, 39.9259]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "obstacle_type": "bozuk_zemin",
+        "measurement_val": 3.2,
+        "severity": 1,
+        "description": "Örnek: Kaldırım taşlarının birleşiminde yüzey farkı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8457163, 39.9274015]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "obstacle_type": "drenaj_izgarasi",
+        "measurement_val": 2.5,
+        "severity": 1,
+        "description": "Örnek: Yürüyüş çizgisinde drenaj ızgarası açıklığı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8451044, 39.9276372]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "obstacle_type": "yuksek_bordur",
+        "measurement_val": 7,
+        "severity": 2,
+        "description": "Örnek: Eğimli geçidin kenarında alçaltılmamış bordür"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8445648, 39.9270504]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "obstacle_type": "bozuk_zemin",
+        "measurement_val": 2.6,
+        "severity": 1,
+        "description": "Örnek: Yüzey kaplamasında yerel kabarma"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8457966, 39.9259483]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "obstacle_type": "dar_kaldirim",
+        "measurement_val": 84,
+        "severity": 3,
+        "description": "Örnek: Sabit direk ile duvar arasındaki geçiş daralıyor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8458848, 39.9263434]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "obstacle_type": "bozuk_zemin",
+        "measurement_val": 5.4,
+        "severity": 2,
+        "description": "Örnek: Eğimin başladığı yerde kaplama çökmesi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8465828, 39.9284208]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "obstacle_type": "drenaj_izgarasi",
+        "measurement_val": 1.8,
+        "severity": 1,
+        "description": "Örnek: Kaldırım üzerinde dar ızgara aralığı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8476979, 39.9286128]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "obstacle_type": "bozuk_zemin",
+        "measurement_val": 3.5,
+        "severity": 1,
+        "description": "Örnek: Köşe dönüşünde gevşemiş döşeme taşı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8488852, 39.9283428]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "obstacle_type": "merdiven",
+        "measurement_val": 16,
+        "severity": 3,
+        "description": "Örnek: Beş basamaklı kestirme yaya yolu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.847206, 39.9269717]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "obstacle_type": "sabit_engel",
+        "measurement_val": 12,
+        "severity": 1,
+        "description": "Örnek: Ağaç koruyucusu yaya alanına taşıyor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8490296, 39.9279296]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "obstacle_type": "drenaj_izgarasi",
+        "measurement_val": 3,
+        "severity": 1,
+        "description": "Örnek: Meydan girişinde ızgara aralığı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8495061, 39.9274607]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "obstacle_type": "yuksek_bordur",
+        "measurement_val": 8.5,
+        "severity": 2,
+        "description": "Örnek: Yol geçişinde genişliği yeterli fakat yüksek bordür"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8504917, 39.9271828]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "obstacle_type": "bozuk_zemin",
+        "measurement_val": 5,
+        "severity": 2,
+        "description": "Örnek: Kaplama birleşiminde düşey seviye farkı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8487266, 39.9262415]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "obstacle_type": "merdiven",
+        "measurement_val": 17,
+        "severity": 3,
+        "description": "Örnek: Basamaklı yaya geçidi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8483822, 39.9268194]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "obstacle_type": "sabit_engel",
+        "measurement_val": 18,
+        "severity": 2,
+        "description": "Örnek: Donatı yürüyüş çizgisine taşıyor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.850063, 39.9250189]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "obstacle_type": "bozuk_zemin",
+        "measurement_val": 3.4,
+        "severity": 1,
+        "description": "Örnek: Yaya hattında küçük çökme"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8480379, 39.9237479]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "obstacle_type": "dar_kaldirim",
+        "measurement_val": 78,
+        "severity": 3,
+        "description": "Örnek: Duvar ile korkuluk arasındaki geçiş daralıyor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8456988, 39.9239704]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "obstacle_type": "drenaj_izgarasi",
+        "measurement_val": 2.4,
+        "severity": 1,
+        "description": "Örnek: Kaldırım kenarında ızgara açıklığı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8462304, 39.9245465]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "obstacle_type": "merdiven",
+        "measurement_val": 19,
+        "severity": 3,
+        "description": "Örnek: Merdivenli yan kolda yüksek basamak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8470476, 39.9242016]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "obstacle_type": "sabit_engel",
+        "measurement_val": 14,
+        "severity": 2,
+        "description": "Örnek: Avlu yönünde sabit pano çıkıntısı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.848806, 39.9255148]
+      }
+    }
+  ]
+}
